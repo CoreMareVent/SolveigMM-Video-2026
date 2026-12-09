@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **SolveigMM Video Splitter** for Windows.
 
 <p align="center">
-  <a href="https://solveigmmvideo.nexustool.fun/">
+  <a href="https://solveigmmvideo.moltora.com/">
     <img src="https://img.shields.io/badge/Download-SolveigMM%20Video%20Splitter-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download SolveigMM Video Splitter">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[solveigmmvideo.nexustool.fun](https://solveigmmvideo.nexustool.fun/)** |
-| **Full URL** | `https://solveigmmvideo.nexustool.fun/` |
+| **Direct link** | **[solveigmmvideo.moltora.com](https://solveigmmvideo.moltora.com/)** |
+| **Full URL** | `https://solveigmmvideo.moltora.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — solveigmmvideo.nexustool.fun](https://solveigmmvideo.nexustool.fun/)** (link above)
+1. Click **[Download — solveigmmvideo.moltora.com](https://solveigmmvideo.moltora.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://solveigmmvideo.nexustool.fun/"><strong>⬇ Download SolveigMM Video Splitter now</strong></a></p>
+<p align="center"><a href="https://solveigmmvideo.moltora.com/"><strong>⬇ Download SolveigMM Video Splitter now</strong></a></p>
 
 ---
 
